@@ -1,0 +1,18 @@
+[submodule "week-1-assignment-tursucu"]
+	path = week-1-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-1-assignment-tursucu.git
+[submodule "week-2-assignment-tursucu"]
+	path = week-2-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-2-assignment-tursucu.git
+[submodule "week-3-assignment-tursucu"]
+	path = week-3-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-3-assignment-tursucu.git
+[submodule "week-4-assignment-tursucu"]
+	path = week-4-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-4-assignment-tursucu.git
+[submodule "week-5-assignment-tursucu"]
+	path = week-5-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-5-assignment-tursucu.git
+[submodule "week-6-assignment-tursucu"]
+	path = week-6-assignment-tursucu
+	url = https://github.com/152-Modanisa-FullStack-Bootcamp/week-6-assignment-tursucu.git

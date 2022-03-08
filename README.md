@@ -1,1 +1,0 @@
-# modanisa-bootcamp-assignments
